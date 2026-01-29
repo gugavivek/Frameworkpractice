@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-28T19:52:43 PST" name="Suite" finished-at="2026-01-28T19:53:18 PST" duration-ms="35392">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidation.ErrorValidation()[pri:0, instance:frameworkpractice.tests.ErrorValidation@4c309d4d]" name="ErrorValidation" class="frameworkpractice.tests.ErrorValidation"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.SubmitOrder(java.util.HashMap)[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" name="SubmitOrder" class="frameworkpractice.tests.SubmitOrderTest"/>
+        <method signature="SubmitOrderTest.verifyorders(java.util.HashMap)[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" name="verifyorders" class="frameworkpractice.tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-01-28T19:52:43 PST" name="SubmitOrderTest" finished-at="2026-01-28T19:53:10 PST" duration-ms="27024">
+      <class name="frameworkpractice.tests.SubmitOrderTest">
+        <test-method is-config="true" signature="LaunchApplication()[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" started-at="2026-01-28T19:52:44 PST" name="LaunchApplication" finished-at="2026-01-28T19:52:50 PST" duration-ms="6809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchApplication -->
+        <test-method signature="SubmitOrder(java.util.HashMap)[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" started-at="2026-01-28T19:52:50 PST" name="SubmitOrder" data-provider="getData" finished-at="2026-01-28T19:53:01 PST" duration-ms="10833" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=IamGod@123, countryName=India, searchkeyword=Ind, email=gugavivek@icloud.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitOrder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" started-at="2026-01-28T19:53:01 PST" name="teardown" finished-at="2026-01-28T19:53:02 PST" duration-ms="550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="LaunchApplication()[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" started-at="2026-01-28T19:53:02 PST" name="LaunchApplication" finished-at="2026-01-28T19:53:08 PST" duration-ms="5950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchApplication -->
+        <test-method signature="verifyorders(java.util.HashMap)[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" started-at="2026-01-28T19:53:08 PST" name="verifyorders" data-provider="getData" finished-at="2026-01-28T19:53:10 PST" duration-ms="1958" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=IamGod@123, countryName=India, searchkeyword=Ind, email=gugavivek@icloud.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyorders -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:frameworkpractice.tests.SubmitOrderTest@139982de]" started-at="2026-01-28T19:53:10 PST" name="teardown" finished-at="2026-01-28T19:53:10 PST" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- frameworkpractice.tests.SubmitOrderTest -->
+    </test> <!-- SubmitOrderTest -->
+    <test started-at="2026-01-28T19:53:11 PST" name="ErrorValidationTest" finished-at="2026-01-28T19:53:18 PST" duration-ms="7853">
+      <class name="frameworkpractice.tests.ErrorValidation">
+        <test-method is-config="true" signature="LaunchApplication()[pri:0, instance:frameworkpractice.tests.ErrorValidation@4c309d4d]" started-at="2026-01-28T19:53:11 PST" name="LaunchApplication" finished-at="2026-01-28T19:53:17 PST" duration-ms="5888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchApplication -->
+        <test-method signature="ErrorValidation()[pri:0, instance:frameworkpractice.tests.ErrorValidation@4c309d4d]" started-at="2026-01-28T19:53:17 PST" name="ErrorValidation" finished-at="2026-01-28T19:53:18 PST" duration-ms="1489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ErrorValidation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:frameworkpractice.tests.ErrorValidation@4c309d4d]" started-at="2026-01-28T19:53:18 PST" name="teardown" finished-at="2026-01-28T19:53:18 PST" duration-ms="464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- frameworkpractice.tests.ErrorValidation -->
+    </test> <!-- ErrorValidationTest -->
+  </suite> <!-- Suite -->
+</testng-results>
